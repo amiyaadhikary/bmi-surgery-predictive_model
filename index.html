@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Development of predictive model for predicting postoperative BMI and optimize bariatric surgery: a single center pilot study"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      onerror="this.href='./assets/css/bootstrap.min.css'"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/navbar-enhanced.css" />
+    <link rel="stylesheet" href="./assets/css/image-zoom.css" />
+    <title>
+      Development of predictive model for predicting postoperative BMI and
+      optimize bariatric surgery: a single center pilot study
+    </title>
+  </head>
+  <body>
+    <!-- Skip to main content link for screen readers -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable"
+      >Skip to main content</a
+    >
+    <nav
+      class="navbar navbar-expand-lg navbar-enhanced sticky-top"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <!-- Navigation Menu -->
+        <div class="navbar-nav-container" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#main-content">
+                <i class="fa-solid fa-home me-1"></i>
+                Home
+              </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="resourcesDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                <i class="fa-solid fa-folder me-1"></i>
+                Resources
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="resourcesDropdown">
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="https://www.sciencedirect.com/science/article/pii/S1550728924006804"
+                    target="_blank"
+                  >
+                    <i class="fa-solid fa-file-lines me-2"></i>
+                    Research Paper
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="https://bariatric-surgery-bmi-prediction-app-v20230612-x4xpw0.streamlit.app/"
+                    target="_blank"
+                  >
+                    <i class="fa-solid fa-calculator me-2"></i>
+                    Web Application
+                  </a>
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#demo-section">
+                    <i class="fa-solid fa-play me-2"></i>
+                    Demo Video
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#">
+                    <i class="fa-solid fa-cubes me-2"></i>
+                    ML Models
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="main-content" class="app-container" role="main">
+      <section
+        class="container py-4 my-0 text-center hero-section"
+        aria-labelledby="hero-title"
+      >
+        <h1
+          id="hero-title"
+          class="display-4 fw-bold text-body-emphasis hero-title mb-4"
+        >
+          Development of Predictive Model for Postoperative BMI and Bariatric
+          Surgery Optimization: A Single Center Pilot Study
+        </h1>
+        <div class="publication-info mb-2">
+          <p class="fs-5 text-secondary hero-subtitle mb-2">
+            <i class="fa-solid fa-book me-2"></i>
+            Surgery for Obesity and Related Diseases
+          </p>
+          <p class="fs-6 text-muted mb-0">Volume 20 (2024) • Pages 1234–1243</p>
+        </div>
+
+        <div class="authors-section mb-2">
+          <h3 class="h6 text-muted mb-3 text-uppercase letter-spacing-1">
+            Authors
+          </h3>
+          <div class="authors-list">
+            <p class="mb-2">
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Biomedical Engineering, Faculty of Medicine, University of Basel, Allschwil, Switzerland"
+                >Vincent Ochs, M.Sc.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, GZO-Hospital, Wetzikon, Switzerland"
+                >Anja Tobler, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Biomedical Engineering, Faculty of Medicine, University of Basel, Allschwil, Switzerland"
+                >Julia Wolleb, Ph.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Biomedical Engineering, Faculty of Medicine, University of Basel, Allschwil, Switzerland"
+                >Florentin Bieder, M.Sc.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Faculty of Medicine, St. George's University of London, London, UK"
+                >Baraa Saad, M.D.</span
+              >,<br />
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, GZO-Hospital, Wetzikon, Switzerland"
+                >Bassey Enodien, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, University of Oklahoma Health Sciences Center, Oklahoma City, Oklahoma"
+                >Laura E. Fischer, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, East Carolina University, Brody School of Medicine, Greenville, North Carolina"
+                >Michael D. Honaker, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, Centre for Gastrointestinal Diseases, Cantonal Hospital Basel-Landschaft, Liestal, Switzerland"
+                >Susanne Drews, M.D.</span
+              >,<br />
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, Centre for Gastrointestinal Diseases, Cantonal Hospital Basel-Landschaft, Liestal, Switzerland"
+                >Ilan Rosenblum, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, Centre for Gastrointestinal Diseases, Cantonal Hospital Basel-Landschaft, Liestal, Switzerland"
+                >Reinhard Stoll, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, Cantonal Hospital Thurgau, Frauenfeld, Switzerland"
+                >Pascal Probst, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, Cantonal Hospital Thurgau, Frauenfeld, Switzerland"
+                >Markus K. M€uller, M.D.</span
+              >,<br />
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Biomedical Engineering, Faculty of Medicine, University of Basel, Allschwil, Switzerland; Clarunis, Department of Visceral Surgery, University Center for Gastrointestinal and Liver Diseases, St. Clara Hospital and University Hospital, Basel, Switzerland"
+                >Jo€el L. Lavanchy, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Clarunis, Department of Visceral Surgery, University Center for Gastrointestinal and Liver Diseases, St. Clara Hospital and University Hospital, Basel, Switzerland"
+                >Stephanie Taha-Mehlitz, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Clarunis, Department of Visceral Surgery, University Center for Gastrointestinal and Liver Diseases, St. Clara Hospital and University Hospital, Basel, Switzerland"
+                >Beat P. M€uller, M.D.</span
+              >,<br />
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, Centre for Gastrointestinal Diseases, Cantonal Hospital Basel-Landschaft, Liestal, Switzerland"
+                >Robert Rosenberg, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Surgery, GZO-Hospital, Wetzikon, Switzerland, Faculty of Medicine, University of Basel, Basel, Switzerland"
+                >Daniel M. Frey, M.D.</span
+              >,
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Biomedical Engineering, Faculty of Medicine, University of Basel, Allschwil, Switzerland"
+                >Philippe C. Cattin, Ph.D.</span
+              >,<br />
+              <span
+                data-bs-toggle="tooltip"
+                data-bs-title="Department of Biomedical Engineering, Faculty of Medicine, University of Basel, Allschwil, Switzerland; Department of Surgery, East Carolina University, Brody School of Medicine, Greenville, North Carolina; Department of Surgery, Centre for Gastrointestinal Diseases, Cantonal Hospital Basel-Landschaft, Liestal, Switzerland"
+                >Anas Taha, M.D.</span
+              >
+            </p>
+          </div>
+        </div>
+
+        <div class="institution-info mb-4">
+          <p class="mb-2">
+            <span class="affiliation">
+              <i class="fa-solid fa-building-columns me-2"></i>
+              University of Basel, Department of Biomedical Engineering
+            </span>
+          </p>
+          <p class="text-secondary small mb-0">
+            <i class="fa-regular fa-calendar-check me-1"></i>
+            Received: 12 January 2024 • Accepted: 30 June 2024
+          </p>
+        </div>
+
+        <div class="action-buttons mb-4">
+          <h3 class="h6 text-muted mb-3 text-uppercase letter-spacing-1">
+            Resources
+          </h3>
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <a
+              href="https://www.sciencedirect.com/science/article/pii/S1550728924006804"
+              class="btn btn-primary btn-icon"
+              target="_blank"
+            >
+              <i class="fa-solid fa-file-lines"></i>
+              Research Paper
+            </a>
+            <a
+              href="https://bariatric-surgery-bmi-prediction-app-v20230612-x4xpw0.streamlit.app/"
+              class="btn btn-outline-primary btn-icon"
+              target="_blank"
+            >
+              <i class="fa-solid fa-calculator"></i>
+              Web Application
+            </a>
+            <a href="#" class="btn btn-outline-secondary btn-icon">
+              <i class="fa-solid fa-cubes"></i>
+              ML Models
+            </a>
+            <a href="#demo-section" class="btn btn-outline-secondary btn-icon">
+              <i class="fa-solid fa-play"></i>
+              Demo Video
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="bg-abstract py-4 section-academic"
+        aria-labelledby="abstract-title"
+      >
+        <div class="container">
+          <h2 id="abstract-title" class="h3 text-center mb-4 abstract-title">
+            <i class="fa-solid fa-file-text me-2"></i>
+            Abstract
+          </h2>
+          <div class="col-lg-10 mx-auto">
+            <div class="abstract-card">
+              <div class="abstract-text">
+                <div class="abstract-section">
+                  <h4 class="abstract-label mb-2">Background</h4>
+                  <p class="mb-3">
+                    The pilot study addresses the challenge of predicting
+                    postoperative outcomes, particularly body mass index (BMI)
+                    trajectories, following bariatric surgery. The complexity of
+                    this task makes preoperative personalized obesity treatment
+                    challenging.
+                  </p>
+                </div>
+
+                <div class="abstract-section">
+                  <h4 class="abstract-label mb-2">Objectives</h4>
+                  <p class="mb-3">
+                    To develop and validate sophisticated machine learning (ML)
+                    algorithms capable of accurately forecasting BMI reductions
+                    up to 5 years following bariatric surgery, aiming to enhance
+                    planning and postoperative care. The secondary goal involves
+                    the creation of an accessible web-based calculator for
+                    healthcare professionals. This is the first article that
+                    compares these methods in BMI prediction.
+                  </p>
+                </div>
+
+                <div class="abstract-section">
+                  <h4 class="abstract-label mb-2">Setting</h4>
+                  <p class="mb-3">
+                    The study was carried out from January 2012 to December 2021
+                    at GZO Adipositas Surgery Center, Switzerland.
+                    Preoperatively, data for 1004 patients were available. Six
+                    months postoperatively, data for 1098 patients were
+                    available. For the time points 12 months, 18 months, 2
+                    years, 3 years, 4 years, and 5 years the following number of
+                    follow-ups were available: 971, 898, 829, 693, 589, and 453.
+                  </p>
+                </div>
+
+                <div class="abstract-section">
+                  <h4 class="abstract-label mb-2">Methods</h4>
+                  <p class="mb-0">
+                    We conducted a comprehensive retrospective review of adult
+                    patients who underwent bariatric surgery (Roux-en-Y gastric
+                    bypass or sleeve gastrectomy), focusing on individuals with
+                    preoperative and postoperative data. Patients with certain
+                    preoperative conditions and those lacking complete data sets
+                    were excluded. Additional exclusion criteria were patients
+                    with incomplete data or follow-up, pregnancy during the
+                    follow-up period, or preoperative BMI ≤ 30 kg/m².
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="bg-academic-soft py-4 section-academic-alt concept-section"
+        aria-labelledby="concept-title"
+      >
+        <div class="container">
+          <h2 id="concept-title" class="h3 text-center mb-4">
+            <i class="fa-solid fa-lightbulb me-2"></i>
+            General Concept
+          </h2>
+          <div class="col-lg-10 mx-auto concept-text">
+            <div class="pipeline-section">
+              <h4 class="concept-subtitle mb-3">Research Pipeline</h4>
+              <p class="mb-3"><strong>The pipeline consists of:</strong></p>
+              <div class="row">
+                <div class="col-md-6">
+                  <ul class="pipeline-list">
+                    <li>
+                      <strong>Feature engineering / preprocessing:</strong>
+                      normalization, imputation, encoding comorbidities,
+                      handling temporal spacing
+                    </li>
+                    <li>
+                      <strong>Model training & selection:</strong>
+                      cross-validation, hyperparameter search, comparison across
+                      architectures
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <ul class="pipeline-list">
+                    <li>
+                      <strong>Prediction tasks:</strong> short-term,
+                      medium-term, long-term forecasting
+                    </li>
+                    <li>
+                      <strong>Deployment:</strong> wrapping predictive models
+                      into a web interface for user input and real-time BMI
+                      curve output
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="container py-4 section-academic-alt"
+        aria-labelledby="results-title"
+      >
+        <h2 id="results-title" class="h3 text-center mb-4">
+          <i class="fa-solid fa-chart-line me-2"></i>
+          Research Results
+        </h2>
+        <div class="col-lg-10 mx-auto">
+          <div class="results-intro mb-4">
+            <p class="lead text-center text-muted">
+              Our comprehensive analysis reveals distinct performance patterns
+              across different machine learning approaches for BMI prediction
+              tasks.
+            </p>
+          </div>
+
+          <div class="results-grid">
+            <div class="result-item">
+              <figure
+                class="mb-3"
+                role="img"
+                aria-labelledby="figure-1-caption"
+              >
+                <img
+                  src="./assets/images/picture_1_task-ab.png"
+                  alt="Random Forest models show strongest performance in short/medium horizons (Tasks A & B)"
+                  class="img-fluid w-100 mb-2 rounded shadow-sm zoomable-image"
+                  data-bs-toggle="modal"
+                  data-bs-target="#imageZoomModal"
+                  data-image-src="./assets/images/picture_1_task-ab.png"
+                  data-image-caption="<strong>Tasks A & B:</strong> Random Forest models demonstrate superior performance for short-term and medium-term BMI predictions."
+                  style="cursor: pointer"
+                />
+                <figcaption
+                  id="figure-1-caption"
+                  class="small text-secondary mt-2"
+                >
+                  <strong>Tasks A & B:</strong> Random Forest models demonstrate
+                  superior performance for short-term and medium-term BMI
+                  predictions.
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="result-item mb-4">
+              <figure
+                class="mb-3"
+                role="img"
+                aria-labelledby="figure-2-caption"
+              >
+                <img
+                  src="./assets/images/picture_1_task-c.png"
+                  alt="Multilayer Perceptron (MLP) models perform best for full-curve, long-term prediction (Task C)"
+                  class="img-fluid w-100 rounded shadow-sm zoomable-image"
+                  data-bs-toggle="modal"
+                  data-bs-target="#imageZoomModal"
+                  data-image-src="./assets/images/picture_1_task-c.png"
+                  data-image-caption="<strong>Task C:</strong> Multilayer Perceptron (MLP) models excel at full-curve, long-term BMI trajectory predictions."
+                  style="cursor: pointer"
+                />
+                <figcaption
+                  id="figure-2-caption"
+                  class="small text-secondary mt-2"
+                >
+                  <strong>Task C:</strong> Multilayer Perceptron (MLP) models
+                  excel at full-curve, long-term BMI trajectory predictions.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <p>
+          <strong
+            >Where can I find this? Is it in a research paper? Please assist me
+            in finding it.</strong
+          >
+          <span style="color: red"
+            >(Insert sample output curves, error histograms, feature importance
+            plots, comparison plots here)</span
+          >
+        </p>
+      </section>
+
+      <section
+        class="container py-4 section-academic"
+        aria-labelledby="webapp-title"
+      >
+        <h2 id="webapp-title" class="h3 text-center mb-4">
+          <i class="fa-solid fa-laptop-code me-2"></i>
+          Web Application
+        </h2>
+        <div class="col-lg-10 mx-auto">
+          <div class="webapp-intro mb-4">
+            <h4 class="h5 mb-3">
+              <i class="fa-solid fa-info-circle me-2"></i>
+              Application Overview
+            </h4>
+            <p>
+              Our web-based application calculates postoperative BMI values for
+              both Preoperative and Postoperative scenarios using the
+              best-performing machine learning models from our study. Built with
+              Streamlit, the application provides real-time predictions based on
+              validated patient data.
+            </p>
+          </div>
+
+          <div class="features-section mb-4">
+            <h4 class="h5 mb-3">
+              <i class="fa-solid fa-star me-2"></i>
+              Key Features
+            </h4>
+            <div class="row">
+              <div class="col-md-6">
+                <ul class="feature-list">
+                  <li>Real-time BMI trajectory predictions</li>
+                  <li>Preoperative and Postoperative scenario modeling</li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul class="feature-list">
+                  <li>User-friendly interface for healthcare professionals</li>
+                  <li>Validated ML models with high accuracy</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div id="demo-section" class="demo-section mb-4">
+            <h4 class="h5 mb-3 text-center">
+              <i class="fa-solid fa-play-circle me-2"></i>
+              Application Demo
+            </h4>
+            <p class="text-center mb-3">
+              <strong
+                >🎬 Watch our demo to see how healthcare professionals can
+                quickly generate personalized BMI predictions and explore
+                surgical outcomes in real time.</strong
+              >
+            </p>
+
+            <div class="text-center mb-3">
+              <video
+                src="./assets/videos/bmi_prediction_app_video-3.25M-dft.webm"
+                controls
+                class="img-fluid rounded shadow-sm"
+                aria-label="BMI prediction application demonstration video"
+              >
+                Your browser does not support the video tag.
+              </video>
+            </div>
+          </div>
+
+          <div class="how-it-works mb-4">
+            <div class="alert alert-info" role="alert">
+              <h5 class="alert-heading mb-2">
+                <i class="fa-solid fa-cogs me-2"></i>
+                How It Works
+              </h5>
+              <p class="mb-0">
+                The application processes user inputs through our trained ML
+                models to generate personalized BMI forecasts. Results are
+                computed recursively for different prediction tasks, providing
+                comprehensive postoperative trajectory analysis for clinical
+                decision-making.
+              </p>
+            </div>
+          </div>
+
+          <div class="cta-section text-center">
+            <p class="mb-4">
+              <strong
+                >Explore personalized BMI forecasts via our web app:</strong
+              >
+            </p>
+            <a
+              href="https://bariatric-surgery-bmi-prediction-app-v20230612-x4xpw0.streamlit.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+              aria-label="Launch BMI-Predictor web application in new tab"
+            >
+              <i class="fa-solid fa-external-link-alt me-2"></i>
+              Launch BMI-Predictor
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <p>
+          <strong>I didn’t understand; assist me in explaining this.</strong>
+          <span style="color: red"
+            >but you can keep some of the figures of the paper (maybe 1-2),
+            PIIS1550728924006804 (3).pdf</span
+          >
+        </p>
+      </section>
+
+      <section
+        class="container py-4 section-academic-alt"
+        aria-labelledby="conclusion-title"
+      >
+        <h2 id="conclusion-title" class="h3 text-center mb-4">
+          <i class="fa-solid fa-check-circle me-2"></i>
+          Conclusion
+        </h2>
+        <div class="col-lg-10 mx-auto">
+          <div class="conclusion-content">
+            <p class="lead mb-4">
+              The ML results obtained can accurately predict postoperative
+              change in BMI after bariatric surgery, suggesting that artificial
+              intelligence tools can be of great value in clinical practice.
+            </p>
+
+            <p class="mb-4">
+              Furthermore, the web application developed from these models could
+              prove to be a valuable tool for physicians, allowing them to
+              predict a patient's ideal change in BMI after surgery and take
+              preventive measures for insufficient weight loss or weight regain.
+            </p>
+
+            <p class="mb-0">
+              Overall, this study highlights the importance of artificial
+              intelligence and ML models in the field of obesity medicine,
+              especially in improving the precision of obesity treatment.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <p>&copy; Vincent Ochs</p>
+      </div>
+    </footer>
+
+    <!-- Image Zoom Modal -->
+    <div
+      class="modal fade"
+      id="imageZoomModal"
+      tabindex="-1"
+      aria-labelledby="imageZoomModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body p-0 text-center">
+            <img
+              id="zoomedImage"
+              src=""
+              alt=""
+              class="img-fluid rounded shadow-lg"
+            />
+            <div class="mt-3">
+              <p id="zoomedImageCaption" class="text-white small mb-0"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Initialize Bootstrap tooltips
+      var tooltipTriggerList = [].slice.call(
+        document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      );
+      var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl);
+      });
+
+      // Enhanced Navbar Functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const navbar = document.querySelector(".navbar-enhanced");
+        const navLinks = document.querySelectorAll(
+          '.navbar-nav .nav-link[href^="#"]'
+        );
+
+        // Add scroll effect to navbar
+        window.addEventListener("scroll", function () {
+          if (window.scrollY > 50) {
+            navbar.classList.add("scrolled");
+          } else {
+            navbar.classList.remove("scrolled");
+          }
+        });
+
+        // Active link highlighting
+        function updateActiveLink() {
+          const sections = document.querySelectorAll("section[id]");
+          const scrollPos = window.scrollY + 100;
+
+          sections.forEach((section) => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.offsetHeight;
+            const sectionId = section.getAttribute("id");
+
+            if (
+              scrollPos >= sectionTop &&
+              scrollPos < sectionTop + sectionHeight
+            ) {
+              navLinks.forEach((link) => {
+                link.classList.remove("active");
+                if (link.getAttribute("href") === "#" + sectionId) {
+                  link.classList.add("active");
+                }
+              });
+            }
+          });
+        }
+
+        // Update active link on scroll
+        window.addEventListener("scroll", updateActiveLink);
+
+        // Smooth scrolling for navigation links
+        navLinks.forEach((link) => {
+          link.addEventListener("click", function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute("href").substring(1);
+            const targetElement = document.getElementById(targetId);
+
+            if (targetElement) {
+              const offsetTop = targetElement.offsetTop - 80; // Account for navbar height
+              window.scrollTo({
+                top: offsetTop,
+                behavior: "smooth",
+              });
+            }
+          });
+        });
+
+        // Close mobile menu when clicking on a link
+        const navbarCollapse = document.querySelector(".navbar-nav-container");
+        navLinks.forEach((link) => {
+          link.addEventListener("click", function () {
+            // Navigation is always visible, no need to close anything
+          });
+        });
+
+        // Image Zoom Functionality
+        const zoomableImages = document.querySelectorAll(".zoomable-image");
+        const imageZoomModal = document.getElementById("imageZoomModal");
+        const zoomedImage = document.getElementById("zoomedImage");
+        const zoomedImageCaption =
+          document.getElementById("zoomedImageCaption");
+        let currentModal = null;
+
+        zoomableImages.forEach((image) => {
+          image.addEventListener("click", function () {
+            const imageSrc = this.getAttribute("data-image-src");
+            const imageCaption = this.getAttribute("data-image-caption");
+
+            zoomedImage.src = imageSrc;
+            zoomedImage.alt = this.alt;
+            zoomedImageCaption.innerHTML = imageCaption;
+
+            // Show the modal
+            currentModal = new bootstrap.Modal(imageZoomModal, {
+              backdrop: true,
+              keyboard: true,
+              focus: true,
+            });
+            currentModal.show();
+          });
+        });
+
+        // Handle modal close events
+        imageZoomModal.addEventListener("hidden.bs.modal", function () {
+          // Clean up any remaining backdrop
+          const backdrops = document.querySelectorAll(".modal-backdrop");
+          backdrops.forEach((backdrop) => backdrop.remove());
+
+          // Remove modal-open class from body
+          document.body.classList.remove("modal-open");
+          document.body.style.overflow = "";
+          document.body.style.paddingRight = "";
+
+          // Reset modal state
+          currentModal = null;
+        });
+
+        // Keyboard navigation for image zoom
+        document.addEventListener("keydown", function (e) {
+          if (imageZoomModal.classList.contains("show")) {
+            if (e.key === "Escape") {
+              if (currentModal) {
+                currentModal.hide();
+              }
+            }
+          }
+        });
+
+        // Prevent modal from closing when clicking on the image
+        zoomedImage.addEventListener("click", function (e) {
+          e.stopPropagation();
+        });
+
+        // Close modal when clicking outside the image
+        imageZoomModal.addEventListener("click", function (e) {
+          if (e.target === imageZoomModal) {
+            if (currentModal) {
+              currentModal.hide();
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
